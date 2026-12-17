@@ -1,0 +1,7 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+apiVersion: v2
+name: gate2-chart
+description: Fixture chart for Gate 2 analyzer coverage
+type: application
+version: 0.1.0
+appVersion: "1.0.0"

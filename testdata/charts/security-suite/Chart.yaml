@@ -1,0 +1,6 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+apiVersion: v2
+name: security-suite
+description: Fixture chart exercising HelmTrace security, image, exposure, and RBAC rules
+version: 0.1.0
+appVersion: "1.0"

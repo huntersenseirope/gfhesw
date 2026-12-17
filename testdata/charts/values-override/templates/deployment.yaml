@@ -1,0 +1,18 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: override-app
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      app: override
+  template:
+    metadata:
+      labels:
+        app: override
+    spec:
+      containers:
+        - name: app
+          image: nginx:1.25
